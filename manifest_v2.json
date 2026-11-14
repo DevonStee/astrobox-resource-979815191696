@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979815191696",
+    "restype": "watchface",
+    "name": "唱针时刻 VINYL CUT",
+    "description": "VINYL CUT_唱针时刻_黑胶唱片\n一张正在转的黑胶, 往下依次为秒、分、时\n目前支持小米手环 10 / 11（含 NFC）/ 9 Pro / 10 Pro\n动态效果在小红书看, 欢迎关注我 @叫我Brin就好.",
+    "preview": [
+      "media/00-预览-动态.webp",
+      "media/03-预览-设备.png",
+      "media/04-预览-读法.png",
+      "media/05-预览-亮屏.png",
+      "media/06-预览-电量与息屏.png"
+    ],
+    "icon": "media/01-图标-1比1.png",
+    "cover": "media/02-封面-3比2.png",
+    "author": [
+      {
+        "name": "brin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在小红书查看动态表盘",
+      "url": "https://xhslink.cn/o/8ierYJqmfrs",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Vinyl Cut Pro.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
