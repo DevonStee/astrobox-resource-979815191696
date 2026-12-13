@@ -71,6 +71,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "VINYL CUT",
+        "description": "## This update\n\n- Added **REDMI Watch 5 / 6**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Notes\n\nVINYL CUT — stylus moment, vinyl record\n\nA spinning vinyl record; going down, it's seconds, minutes, then hours\n\nSee the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好."
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
